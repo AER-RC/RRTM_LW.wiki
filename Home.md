@@ -3,7 +3,7 @@
 ### Key features of RRTM_LW are:
 
 <ul><li>K-distributions are obtained directly from a line-by-line radiative transfer code, [LBLRTM] (https://www.github.com/AER-RC/LBLRTM), which has been extensively validated against observations, principally at the ARM climate research facilities</li>
-<li>Water vapor continuum absorption coefficients are consistent with those in [MT_CKD 2.5.](https://www.github.com/AER-RC/MT_CKD)</li>
+<li>Water vapor continuum absorption coefficients are consistent with those in [MT_CKD 2.5] (https://www.github.com/AER-RC/MT_CKD)</li>
 <li>Fluxes and cooling rates can be calculated over sixteen bands contiguous bands in the longwave (10-3250 cm-1)</li>
 <li>Scattering capability is available through the radiative transfer solver DISORT</li>
 <li>Modeled molecular absorbers are:  water vapor, carbon dioxide, ozone, nitrous oxide, methane, oxygen, nitrogen and halocarbons.</li>
