@@ -7,7 +7,7 @@
 <li>Fluxes and cooling rates can be calculated over sixteen bands contiguous bands in the longwave (10-3250 cm-1)</li>
 <li>Scattering capability is available through the radiative transfer solver DISORT</li>
 <li>Modeled molecular absorbers are:  water vapor, carbon dioxide, ozone, nitrous oxide, methane, oxygen, nitrogen and halocarbons.</li>
-<li>Fluxes calculated by RRTM agree with those computed by LBLRTM within 1.5 W/m2 at all levels, and the computed cooling rates agree to within 0.1 K/day in the troposphere and 0.3 K/day in the stratosphere.</li>
+<li>Fluxes calculated by RRTM_LW agree with those computed by LBLRTM within 1.5 W/m2 at all levels, and the computed cooling rates agree to within 0.1 K/day in the troposphere and 0.3 K/day in the stratosphere.</li>
 <li>Water clouds:
        <ul><li>The optical properties of water clouds are calculated for each spectral band from the Hu and Stamnes 
        parameterization. The optical depth, single-scattering albedo, and asymmetry parameter are 
