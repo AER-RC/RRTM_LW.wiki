@@ -1,5 +1,5 @@
 ## RRTM is a rapid radiative transfer model which utilizes the correlated-k approach to calculate fluxes and heating rates efficiently and accurately.
- 
+
 ### Key features of RRTM_LW are:
 
     1) K-distributions are obtained directly from a line-by-line radiative transfer code, [LBLRTM]
